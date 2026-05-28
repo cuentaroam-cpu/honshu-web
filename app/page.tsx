@@ -303,6 +303,84 @@ export default function Home() {
 
       </section>
 
+      {/* CARD 4 */}
+
+<div className="bg-white/5 backdrop-blur-xl rounded-3xl overflow-hidden border border-white/10 hover:border-red-500/40 hover:shadow-[0_0_40px_rgba(255,0,0,0.15)] transition-all hover:-translate-y-3 duration-500 animate-fadeIn">
+
+  <img
+    src="https://images.unsplash.com/photo-1547592180-85f173990554"
+    className="w-full h-72 object-cover hover:scale-110 transition duration-700"
+  />
+
+  <div className="p-6">
+
+    <h3 className="text-3xl font-bold">
+      Ensalada Nikkei
+    </h3>
+
+    <p className="text-zinc-400 mt-3">
+      Salmón, langostinos, palta y arroz sushi.
+    </p>
+
+    <div className="flex items-center justify-between mt-6">
+
+      <span className="text-2xl font-bold">
+        $22.000
+      </span>
+
+      <a
+        href="https://wa.me/5492254594597?text=Hola%20HONSHU,%20quiero%20pedir%20una%20Ensalada%20Nikkei"
+        target="_blank"
+        className="bg-white text-black px-5 py-2 rounded-full font-bold hover:scale-105 transition"
+      >
+        Pedir
+      </a>
+
+    </div>
+
+  </div>
+
+</div>
+
+{/* CARD 5 */}
+
+<div className="bg-white/5 backdrop-blur-xl rounded-3xl overflow-hidden border border-white/10 hover:border-red-500/40 hover:shadow-[0_0_40px_rgba(255,0,0,0.15)] transition-all hover:-translate-y-3 duration-500 animate-fadeIn">
+
+  <img
+    src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d"
+    className="w-full h-72 object-cover hover:scale-110 transition duration-700"
+  />
+
+  <div className="p-6">
+
+    <h3 className="text-3xl font-bold">
+      Langostinos Jumbo
+    </h3>
+
+    <p className="text-zinc-400 mt-3">
+      Langostinos crocantes empanizados en panko.
+    </p>
+
+    <div className="flex items-center justify-between mt-6">
+
+      <span className="text-2xl font-bold">
+        $24.000
+      </span>
+
+      <a
+        href="https://wa.me/5492254594597?text=Hola%20HONSHU,%20quiero%20pedir%20Langostinos%20Jumbo"
+        target="_blank"
+        className="bg-white text-black px-5 py-2 rounded-full font-bold hover:scale-105 transition"
+      >
+        Pedir
+      </a>
+
+    </div>
+
+  </div>
+
+</div>
+
       {/* CONTACTO */}
 
       <section
