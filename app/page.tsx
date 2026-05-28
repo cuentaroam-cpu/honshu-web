@@ -301,9 +301,7 @@ export default function Home() {
 
         </div>
 
-      </section>
-
-      {/* CARD 4 */}
+        {/* CARD 4 */}
 
 <div className="bg-white/5 backdrop-blur-xl rounded-3xl overflow-hidden border border-white/10 hover:border-red-500/40 hover:shadow-[0_0_40px_rgba(255,0,0,0.15)] transition-all hover:-translate-y-3 duration-500 animate-fadeIn">
 
@@ -380,6 +378,8 @@ export default function Home() {
   </div>
 
 </div>
+
+      </section>
 
       {/* CONTACTO */}
 
